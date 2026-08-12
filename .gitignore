@@ -1,0 +1,6 @@
+﻿logs/
+sites/*/private/
+sites/*/public/files/
+*.pyc
+__pycache__/
+.env
